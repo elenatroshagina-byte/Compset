@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Конкуренты - прототип</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Основная навигация">
+        <div class="provider">
+          <button class="icon-button inverse" aria-label="Меню">⋮</button>
+          <div class="avatar">P</div>
+          <div class="provider-text">
+            <span>Имя провайдера</span>
+            <small>000000&nbsp;&nbsp;&nbsp;&nbsp;Город</small>
+          </div>
+        </div>
+
+        <nav class="menu">
+          <button class="menu-item level-1">
+            <span class="menu-icon">☼</span>
+            <span>Помощник</span>
+            <span class="chevron">⌃</span>
+          </button>
+          <button class="menu-item level-1">
+            <span class="menu-icon">▣</span>
+            <span>Управление номерами</span>
+            <span class="chevron">⌄</span>
+          </button>
+          <button class="menu-item level-1">
+            <span class="menu-icon">⌂</span>
+            <span>Настройки гостиницы</span>
+            <span class="chevron">⌄</span>
+          </button>
+          <button class="menu-item sub">Общие настройки</button>
+          <button class="menu-item sub">Банковские реквизиты</button>
+          <button class="menu-item sub">Система налогообложения</button>
+          <button class="menu-item sub">Способы оплаты</button>
+          <button class="menu-item sub">Комментарии для гостей</button>
+          <button class="menu-item sub">Ранний заезд / Поздний выезд</button>
+          <button class="menu-item sub">Аннуляции и штрафы</button>
+          <button class="menu-item sub">Услуги</button>
+          <button class="menu-item sub">Трансферы</button>
+          <button class="menu-item sub">Описание, фото и удобства</button>
+          <button class="menu-item sub">Переводы текстов</button>
+          <button class="menu-item sub">Промокоды</button>
+          <button class="menu-item sub">Правила округления</button>
+          <button class="menu-item sub">Подключения API</button>
+          <button class="menu-item sub selected">Конкуренты</button>
+        </nav>
+
+        <div class="support">
+          <p>Служба поддержки TravelLine</p>
+          <p>support@travelline.ru</p>
+          <div class="support-grid">
+            <span>будние дни<br />3:00—22:00 МСК</span>
+            <span>+7 (499) 703-34-80<br />+7 (495) 287-97-28</span>
+            <span>выходные<br />8:00—19:00 МСК</span>
+            <span>+7 (499) 681-23-37</span>
+          </div>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <button class="icon-button" id="globalBack" aria-label="Назад">‹</button>
+          <div class="topbar-spacer"></div>
+          <button class="icon-button" aria-label="Документы">▣</button>
+          <button class="icon-button" aria-label="Настройки">⚙</button>
+          <button class="icon-button" aria-label="Уведомления">♢</button>
+          <button class="icon-button" aria-label="Помощь">?</button>
+          <button class="icon-button" aria-label="Поиск">⌕</button>
+          <button class="user-button">◎ elena.trosha</button>
+        </header>
+
+        <section class="content">
+          <div class="route-page active" id="competitorsRoute">
+            <h1>Конкуренты</h1>
+            <div class="title-actions">
+              <button class="btn secondary" id="hotelbaseButton">
+                Добавить отель <span class="linkish">HotelBase</span><span class="badge danger">A</span>
+              </button>
+            </div>
+
+            <div class="tabs" role="tablist" aria-label="Разделы страницы">
+              <button class="tab active" role="tab" aria-selected="true" data-tab="competitors">Конкуренты отеля</button>
+              <button class="tab" role="tab" aria-selected="false" data-tab="settings">
+                Отель провайдера, язык и валюта <span class="badge danger">A</span>
+              </button>
+              <div class="tab-fill"></div>
+            </div>
+
+            <section class="tab-page active" id="competitorsPage" aria-labelledby="competitors">
+              <article class="tile competitors-tile">
+                <header class="tile-header">
+                  <h2>Список конкурентов</h2>
+                  <button class="btn primary" id="addCompetitorButton"><span class="btn-icon">+</span>Добавить</button>
+                </header>
+                <div class="table-wrap">
+                  <table class="competitors-table">
+                    <thead>
+                      <tr>
+                        <th>Конкурент</th>
+                        <th class="switch-col">Вкл.</th>
+                        <th>Сбор цен<br /><small>До 5 активных отелей</small></th>
+                        <th class="switch-col">Вкл.</th>
+                        <th>Сбор отзывов<br /><small>До 10 активных отелей</small></th>
+                        <th class="action-col">Действие</th>
+                      </tr>
+                    </thead>
+                    <tbody id="competitorsRows"></tbody>
+                  </table>
+                </div>
+              </article>
+            </section>
+
+            <section class="tab-page" id="settingsPage" aria-labelledby="settings">
+              <article class="tile hotel-tile">
+                <header class="tile-header">
+                  <h2>Мой отель</h2>
+                  <button class="btn secondary" id="replaceHotelButton">Заменить</button>
+                </header>
+                <div class="hotel-filled" id="hotelFilled">
+                  <span class="status-badge hidden" id="hotelCollectionBadge">Идет сбор данных...</span>
+                  <a class="hotel-link" id="hotelLink" href="#" data-action="open-hotelbase">Отель Йошка 118</a>
+                  <p class="helper" id="hotelAddress">г. Йошкар-Ола, Республика Марий Эл</p>
+                  <dl class="hotel-details">
+                    <dt>Источники сбора цен</dt>
+                    <dd>Форма бронирования, Яндекс Путешествия, Agoda</dd>
+                    <dt>Источники сбора отзывов</dt>
+                    <dd>Форма бронирования, Яндекс Путешествия, Agoda</dd>
+                  </dl>
+                  <p class="status hidden" id="collectionStatus">Запущен сбор категорий для нового основного отеля</p>
+                </div>
+                <div class="empty-state hidden" id="hotelEmpty">
+                  <p>Отель не добавлен, добавьте</p>
+                </div>
+              </article>
+
+              <article class="tile form-tile">
+                <header class="tile-header">
+                  <h2>Язык и валюта сбора</h2>
+                </header>
+                <div class="form-grid">
+                  <label for="languageSelect">Язык</label>
+                  <select id="languageSelect">
+                    <option>English</option>
+                    <option>Русский</option>
+                    <option>Deutsch</option>
+                  </select>
+
+                  <label for="currencySelect">Валюта</label>
+                  <div>
+                    <select id="currencySelect">
+                      <option>USD</option>
+                      <option>EUR</option>
+                      <option>RUB</option>
+                    </select>
+                    <p class="warning-text hidden" id="currencyWarning">Изменение валюты может повлиять на корректность работы переопределений тарифов в Rate Match</p>
+                  </div>
+                </div>
+              </article>
+
+              <button class="btn primary save-button" id="saveButton">Сохранить</button>
+            </section>
+          </div>
+
+          <section class="route-page add-competitor-route" id="addCompetitorRoute" aria-label="Добавить конкурента">
+            <h1>Добавить конкурента</h1>
+            <article class="tile add-hotels-panel">
+              <header class="tile-header">
+                <h2>Список отелей</h2>
+              </header>
+              <div class="add-hotels-body">
+                <div class="add-filters">
+                  <div class="filter-open">
+                    <button class="filter-chip" data-filter-dropdown="country" type="button">Страна: <span>Все</span></button>
+                    <div class="filter-menu">
+                      <button class="filter-reset" type="button">× Сбросить все</button>
+                      <label><input type="checkbox" checked /> Таиланд</label>
+                      <label><input type="checkbox" checked /> Россия</label>
+                      <label><input type="checkbox" checked /> Турция</label>
+                      <label><input type="checkbox" checked /> ОАЭ</label>
+                      <label><input type="checkbox" checked /> Индонезия</label>
+                    </div>
+                  </div>
+                  <div class="filter-open">
+                    <button class="filter-chip" data-filter-dropdown="region" type="button">Регион: <span>Все</span></button>
+                    <div class="filter-menu">
+                      <button class="filter-reset" type="button">× Сбросить все</button>
+                      <label><input type="checkbox" checked /> Центральный</label>
+                      <label><input type="checkbox" checked /> Северо - Восточный</label>
+                      <label><input type="checkbox" checked /> Северный</label>
+                      <label><input type="checkbox" checked /> Южный</label>
+                      <label><input type="checkbox" checked /> Восточный</label>
+                      <label><input type="checkbox" checked /> Западный</label>
+                      <label><input type="checkbox" checked /> Столичный</label>
+                    </div>
+                  </div>
+                  <div class="filter-open">
+                    <button class="filter-chip" data-filter-dropdown="city" type="button">Город: <span>Все</span></button>
+                    <div class="filter-menu">
+                      <button class="filter-reset" type="button">× Сбросить все</button>
+                      <label><input type="checkbox" checked /> Пхукет</label>
+                      <label><input type="checkbox" checked /> Бангкок</label>
+                      <label><input type="checkbox" checked /> Патонг</label>
+                      <label><input type="checkbox" checked /> Казань</label>
+                      <label><input type="checkbox" checked /> Йошкар-Ола</label>
+                    </div>
+                  </div>
+                  <button class="btn secondary apply-filter">Применить</button>
+                  <label class="add-search">
+                    <span aria-hidden="true">⌕</span>
+                    <input id="addHotelsSearch" type="search" placeholder="Название или ID отеля" />
+                  </label>
+                </div>
+
+                <p class="hotels-count">Отелей: <strong>1 500</strong></p>
+                <div class="add-table-top">
+                  <div></div>
+                  <div class="pagination" aria-label="Пагинация">
+                    <button disabled>‹‹</button>
+                    <button disabled>‹</button>
+                    <button class="active">1</button>
+                    <button>2</button>
+                    <button>3</button>
+                    <button>4</button>
+                    <button>5</button>
+                    <button>6</button>
+                    <button>›</button>
+                    <button>››</button>
+                  </div>
+                </div>
+
+                <div class="add-table-wrap">
+                  <table class="add-hotels-table">
+                    <thead>
+                      <tr>
+                        <th class="check-cell"><input type="checkbox" aria-label="Выбрать все" /></th>
+                        <th>Отель</th>
+                        <th>Адрес</th>
+                        <th>Источники сбора цен</th>
+                        <th>Источники сбора отзывов</th>
+                      </tr>
+                    </thead>
+                    <tbody id="addHotelsRows"></tbody>
+                  </table>
+                </div>
+
+                <div class="add-table-actions">
+                  <button class="btn primary" id="addSelectedCompetitors" disabled><span class="btn-icon">+</span>Добавить</button>
+                  <div class="pagination" aria-label="Пагинация">
+                    <button disabled>‹‹</button>
+                    <button disabled>‹</button>
+                    <button class="active">1</button>
+                    <button>2</button>
+                    <button>3</button>
+                    <button>4</button>
+                    <button>5</button>
+                    <button>6</button>
+                    <button>›</button>
+                    <button>››</button>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </section>
+
+          <section class="route-page replace-hotel-route" id="replaceHotelRoute" aria-label="Заменить отель">
+            <h1>Заменить отель</h1>
+            <article class="tile add-hotels-panel">
+              <header class="tile-header">
+                <h2>Список отелей</h2>
+              </header>
+              <div class="add-hotels-body">
+                <div class="add-filters">
+                  <div class="filter-open">
+                    <button class="filter-chip" data-filter-dropdown="replace-country" type="button">Страна: <span>Все</span></button>
+                    <div class="filter-menu">
+                      <button class="filter-reset" type="button">× Сбросить все</button>
+                      <label><input type="checkbox" checked /> Таиланд</label>
+                      <label><input type="checkbox" checked /> Россия</label>
+                      <label><input type="checkbox" checked /> Турция</label>
+                      <label><input type="checkbox" checked /> ОАЭ</label>
+                      <label><input type="checkbox" checked /> Индонезия</label>
+                    </div>
+                  </div>
+                  <div class="filter-open">
+                    <button class="filter-chip" data-filter-dropdown="replace-region" type="button">Регион: <span>Все</span></button>
+                    <div class="filter-menu">
+                      <button class="filter-reset" type="button">× Сбросить все</button>
+                      <label><input type="checkbox" checked /> Центральный</label>
+                      <label><input type="checkbox" checked /> Северо - Восточный</label>
+                      <label><input type="checkbox" checked /> Северный</label>
+                      <label><input type="checkbox" checked /> Южный</label>
+                      <label><input type="checkbox" checked /> Восточный</label>
+                      <label><input type="checkbox" checked /> Западный</label>
+                      <label><input type="checkbox" checked /> Столичный</label>
+                    </div>
+                  </div>
+                  <div class="filter-open">
+                    <button class="filter-chip" data-filter-dropdown="replace-city" type="button">Город: <span>Все</span></button>
+                    <div class="filter-menu">
+                      <button class="filter-reset" type="button">× Сбросить все</button>
+                      <label><input type="checkbox" checked /> Пхукет</label>
+                      <label><input type="checkbox" checked /> Бангкок</label>
+                      <label><input type="checkbox" checked /> Патонг</label>
+                      <label><input type="checkbox" checked /> Казань</label>
+                      <label><input type="checkbox" checked /> Йошкар-Ола</label>
+                    </div>
+                  </div>
+                  <button class="btn secondary apply-filter">Применить</button>
+                  <label class="add-search">
+                    <span aria-hidden="true">⌕</span>
+                    <input id="replaceHotelsSearch" type="search" placeholder="Название или ID отеля" />
+                  </label>
+                </div>
+
+                <p class="hotels-count">Отелей: <strong>1 500</strong></p>
+                <div class="add-table-top">
+                  <div></div>
+                  <div class="pagination" aria-label="Пагинация">
+                    <button disabled>‹‹</button>
+                    <button disabled>‹</button>
+                    <button class="active">1</button>
+                    <button>2</button>
+                    <button>3</button>
+                    <button>4</button>
+                    <button>5</button>
+                    <button>6</button>
+                    <button>›</button>
+                    <button>››</button>
+                  </div>
+                </div>
+
+                <div class="add-table-wrap">
+                  <table class="add-hotels-table replace-hotels-table">
+                    <thead>
+                      <tr>
+                        <th>Отель</th>
+                        <th>Адрес</th>
+                        <th>Источники сбора цен</th>
+                        <th>Источники сбора отзывов</th>
+                        <th class="replace-action-cell">Действие</th>
+                      </tr>
+                    </thead>
+                    <tbody id="replaceHotelsRows"></tbody>
+                  </table>
+                </div>
+
+                <div class="add-table-actions replace-actions">
+                  <div></div>
+                  <div class="pagination" aria-label="Пагинация">
+                    <button disabled>‹‹</button>
+                    <button disabled>‹</button>
+                    <button class="active">1</button>
+                    <button>2</button>
+                    <button>3</button>
+                    <button>4</button>
+                    <button>5</button>
+                    <button>6</button>
+                    <button>›</button>
+                    <button>››</button>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </section>
+
+          <section class="route-page hotelbase-route" id="hotelbaseRoute" aria-label="HotelBase">
+            <button class="back-link" id="backFromHotelBase">‹ Назад к конкурентам</button>
+            <div class="hotelbase-head">
+              <div>
+                <h1>HotelBase</h1>
+                <p>Выберите отель, который нужно добавить в блок «Мой отель»</p>
+              </div>
+              <button class="btn primary" id="addHotelBaseRow"><span class="btn-icon">+</span>Добавить отель</button>
+            </div>
+
+            <article class="tile hotelbase-panel">
+              <header class="tile-header">
+                <h2>Список отелей</h2>
+                <label class="hotelbase-search">
+                  <span>Поиск</span>
+                  <input id="hotelbaseSearch" type="search" placeholder="Название, город или ID" />
+                </label>
+              </header>
+              <div class="hotelbase-list" id="hotelbaseList"></div>
+            </article>
+          </section>
+        </section>
+
+        <footer class="footer">
+          <div>
+            <p>© TRAVELLINE SYSTEMS LLC, 2021 – 2024</p>
+            <p>TravelLine: Platform. Automation solutions for hospitality</p>
+          </div>
+          <div class="footer-logo">▦</div>
+        </footer>
+      </main>
+    </div>
+
+    <div class="modal-backdrop hidden" id="modalBackdrop" aria-hidden="true">
+      <section class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle">
+        <header class="dialog-header">
+          <h2 id="dialogTitle">Сохранить изменения?</h2>
+          <button class="icon-button close" id="dialogClose" aria-label="Закрыть">×</button>
+        </header>
+        <div class="dialog-body">
+          <div class="warning-icon" aria-hidden="true">!</div>
+          <p id="dialogText">Вы действительно хотите сохранить изменения?</p>
+        </div>
+        <footer class="dialog-footer" id="dialogActions"></footer>
+      </section>
+    </div>
+
+    <div class="toast hidden" id="toast" role="status">
+      <span class="toast-icon" aria-hidden="true">✓</span>
+      <span class="toast-message" id="toastMessage"></span>
+      <button class="toast-close" id="toastClose" type="button" aria-label="Закрыть уведомление">×</button>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
