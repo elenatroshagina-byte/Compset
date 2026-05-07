@@ -13,25 +13,159 @@ const competitors = [
 
 const hotelBaseHotels = [
   {
-    name: "Отель Йошка 118",
-    address: "г. Йошкар-Ола, Республика Марий Эл",
-    id: "HB-118",
-    priceSources: "Форма бронирования, Яндекс Путешествия, Agoda",
-    reviewSources: "Яндекс Путешествия, Agoda",
+    id: "2008",
+    name: "Deluxe Room - RETAIL",
+    sources: [
+      ["BOOKING", "success"],
+      ["BOOKING ENGINE", "success"],
+      ["AGODA", "success"],
+      ["ОСТРОВОК", "danger"],
+    ],
+    country: "Таиланд",
+    region: "Пхукет",
+    city: "Патонг",
+    address: "Сои Хемингвэйс Силк, Патонг, Пхукет",
+    priceSources: "BOOKING, BOOKING ENGINE, AGODA, ОСТРОВОК",
+    reviewSources: "BOOKING, AGODA",
   },
   {
-    name: "Support1 Hotel",
-    address: "г. Казань, Республика Татарстан",
-    id: "HB-204",
-    priceSources: "Форма бронирования, 2Gis",
-    reviewSources: "Яндекс Путешествия, Agoda, 2Gis",
-  },
-  {
+    id: "20567",
     name: "Patong Beach Resort",
-    address: "Patong, Phuket, Thailand",
-    id: "HB-512",
-    priceSources: "Форма бронирования, Яндекс Путешествия, Agoda",
-    reviewSources: "Яндекс Путешествия, Agoda",
+    sources: [
+      ["BOOKING", "success"],
+      ["BOOKING ENGINE", "success"],
+      ["AGODA", "success"],
+      ["ЯНДЕКС ПУТЕШЕСТВИЯ", "muted"],
+    ],
+    country: "Таиланд",
+    region: "Пхукет",
+    city: "Патонг",
+    address: "Бангла-роуд, Патонг, Пхукет, Таиланд",
+    priceSources: "BOOKING, BOOKING ENGINE, AGODA",
+    reviewSources: "BOOKING, AGODA, ЯНДЕКС ПУТЕШЕСТВИЯ",
+  },
+  {
+    id: "2012",
+    name: "Ocean View Suite - PROMO",
+    sources: [
+      ["BOOKING", "success"],
+      ["BOOKING ENGINE", "success"],
+      ["AGODA", "danger"],
+    ],
+    country: "Таиланд",
+    region: "Пхукет",
+    city: "Ката",
+    address: "Пляж Ката, Ката, Пхукет, Таиланд",
+    priceSources: "BOOKING, BOOKING ENGINE, AGODA",
+    reviewSources: "BOOKING, AGODA",
+  },
+  {
+    id: "45210",
+    name: "Mountain Escape Lodge",
+    sources: [
+      ["BOOKING", "success"],
+      ["BOOKING ENGINE", "success"],
+      ["AGODA", "success"],
+      ["ЯНДЕКС ПУТЕШЕСТВИЯ", "success"],
+    ],
+    country: "Таиланд",
+    region: "Бангкок",
+    city: "Бангкок",
+    address: "Рынок Чатучак, Бангкок, Таиланд",
+    priceSources: "BOOKING, BOOKING ENGINE, AGODA, ЯНДЕКС ПУТЕШЕСТВИЯ",
+    reviewSources: "BOOKING, AGODA, ЯНДЕКС ПУТЕШЕСТВИЯ",
+  },
+  {
+    id: "1999",
+    name: "Garden Villa - EARLY BIRD",
+    sources: [
+      ["BOOKING", "success"],
+      ["BOOKING ENGINE", "success"],
+      ["AGODA", "muted"],
+    ],
+    country: "Таиланд",
+    region: "Бангкок",
+    city: "Бангкок",
+    address: "Улица Каосан, Бангкок, Таиланд",
+    priceSources: "BOOKING, BOOKING ENGINE",
+    reviewSources: "BOOKING, AGODA",
+  },
+  {
+    id: "32489",
+    name: "City Center Apartment",
+    sources: [
+      ["BOOKING", "success"],
+      ["BOOKING ENGINE", "success"],
+      ["ОСТРОВОК", "danger"],
+      ["ЯНДЕКС ПУТЕШЕСТВИЯ", "success"],
+    ],
+    country: "Таиланд",
+    region: "Сураттхани",
+    city: "Кхао Сок",
+    address: "Национальный парк Кхао Сок, Сураттхани, Таиланд",
+    priceSources: "BOOKING, BOOKING ENGINE, ОСТРОВОК, ЯНДЕКС ПУТЕШЕСТВИЯ",
+    reviewSources: "BOOKING, ЯНДЕКС ПУТЕШЕСТВИЯ",
+  },
+  {
+    id: "2025",
+    name: "Penthouse Suite - WEEKEND",
+    sources: [
+      ["BOOKING", "success"],
+      ["BOOKING ENGINE", "success"],
+      ["AGODA", "success"],
+    ],
+    country: "Таиланд",
+    region: "Бангкок",
+    city: "Бангкок",
+    address: "Храм Ват Арун, Бангкок, Таиланд",
+    priceSources: "BOOKING, BOOKING ENGINE, AGODA",
+    reviewSources: "BOOKING, AGODA",
+  },
+  {
+    id: "17834",
+    name: "Lakeside Cabin",
+    sources: [
+      ["BOOKING", "success"],
+      ["BOOKING ENGINE", "muted"],
+      ["AGODA", "success"],
+    ],
+    country: "Таиланд",
+    region: "Пхукет",
+    city: "Патонг",
+    address: "Пляж Патонг, Патонг, Пхукет, Таиланд",
+    priceSources: "BOOKING, BOOKING ENGINE, AGODA",
+    reviewSources: "BOOKING, AGODA",
+  },
+  {
+    id: "2015",
+    name: "Family Room - SUMMER DEAL",
+    sources: [
+      ["BOOKING", "success"],
+      ["BOOKING ENGINE", "success"],
+      ["AGODA", "danger"],
+    ],
+    country: "Таиланд",
+    region: "Сураттхани",
+    city: "Кхао Сок",
+    address: "Национальный парк Кхао Сок, Сураттхани, Таиланд",
+    priceSources: "BOOKING, BOOKING ENGINE, AGODA",
+    reviewSources: "BOOKING, AGODA",
+  },
+  {
+    id: "38976",
+    name: "Historic Downtown Inn",
+    sources: [
+      ["BOOKING", "success"],
+      ["BOOKING ENGINE", "success"],
+      ["AGODA", "success"],
+      ["ОСТРОВОК", "muted"],
+    ],
+    country: "Таиланд",
+    region: "Канчанабури",
+    city: "Канчанабури",
+    address: "Мост на реке Квай, Канчанабури, Таиланд",
+    priceSources: "BOOKING, BOOKING ENGINE, AGODA, ОСТРОВОК",
+    reviewSources: "BOOKING, AGODA",
   },
 ];
 
@@ -53,6 +187,7 @@ let dirty = false;
 let modalMode = null;
 let toastTimer = null;
 let pendingDeleteIndex = null;
+let hotelDetailReturnRoute = "competitors";
 const selectedCandidateIds = new Set();
 
 const rows = document.querySelector("#competitorsRows");
@@ -81,6 +216,98 @@ const replaceHotelsSearch = document.querySelector("#replaceHotelsSearch");
 const hotelbaseRoute = document.querySelector("#hotelbaseRoute");
 const hotelbaseList = document.querySelector("#hotelbaseList");
 const hotelbaseSearch = document.querySelector("#hotelbaseSearch");
+const hotelbaseCount = document.querySelector("#hotelbaseCount");
+const hotelDetailRoute = document.querySelector("#hotelDetailRoute");
+const hotelDetailTitle = document.querySelector("#hotelDetailTitle");
+const hotelDetailCountry = document.querySelector("#hotelDetailCountry");
+const hotelDetailRegion = document.querySelector("#hotelDetailRegion");
+const hotelDetailCity = document.querySelector("#hotelDetailCity");
+const hotelDetailAddress = document.querySelector("#hotelDetailAddress");
+const hotelDetailSources = document.querySelector("#hotelDetailSources");
+
+// Static prototype adapter: mirrors Reactor component roles without adding a React build step.
+function applyReactorComponents(root = document) {
+  const mark = (selector, component, variant) => {
+    root.querySelectorAll(selector).forEach((element) => {
+      element.dataset.reactorComponent = component;
+      if (variant) element.dataset.reactorVariant = variant;
+    });
+  };
+
+  mark(".app-shell", "Scaffold");
+  mark(".sidebar", "MainMenu");
+  mark(".topbar", "Ribbon");
+  mark(".content", "Page");
+  mark("h1", "PageTitle");
+  mark(".menu-item", "MenuItem");
+  mark(".support", "SupportCard");
+  mark(".tile", "Tile");
+  mark(".tile-header, .hotelbase-panel-header", "TileHeader");
+  mark(".btn", "Button");
+  mark(".btn.primary", "PrimaryButton", "primary");
+  mark(".btn.secondary", "Button", "default");
+  mark(".icon-button, .delete-btn, .hotelbase-action-button", "IconButton");
+  mark(".dash-button", "DashedButton");
+  mark(".tabs", "ContentSwitcher");
+  mark(".switch", "Switch");
+  mark("table", "Table");
+  mark(".pagination", "Pagination");
+  mark(".filter-chip, .detail-field.select-like", "SelectButton");
+  mark(".filter-menu", "SelectPopup");
+  mark(".reactor-select", "Select");
+  mark("select", "SelectField");
+  mark("input[type='search']", "SearchField");
+  mark("input:not([type]), input[type='text']", "Field");
+  mark(".modal-backdrop", "DialogWindow");
+  mark(".toast", "SnackbarWindow");
+  mark(".toggle-tooltip", "HintWindow");
+  mark(".badge, .status-badge, .source-badge", "Badge");
+
+  root.querySelectorAll(".source-badge").forEach((element) => {
+    element.dataset.reactorVariant = "outlined";
+    element.dataset.reactorStatus = element.classList.contains("success")
+      ? "success"
+      : element.classList.contains("danger")
+        ? "danger"
+        : "neutral";
+  });
+
+  root.querySelectorAll(".reactor-select").forEach((element) => {
+    element.dataset.reactorMultiple = "true";
+  });
+
+  root.querySelectorAll(".tab").forEach((element) => {
+    element.dataset.reactorComponent = "Button";
+    element.dataset.reactorVariant = element.classList.contains("active") ? "selected" : "default";
+  });
+}
+
+function updateReactorSelectSummary(selectRoot) {
+  const checkboxes = Array.from(selectRoot.querySelectorAll(".filter-menu input[type='checkbox']"));
+  const button = selectRoot.querySelector(".filter-chip");
+  if (!button || checkboxes.length === 0) return;
+
+  const selectedCount = checkboxes.filter((checkbox) => checkbox.checked).length;
+  const label = selectRoot.dataset.selectLabel || button.textContent.split(":")[0].trim();
+  const value = selectedCount === checkboxes.length ? "Все" : `${selectedCount} из ${checkboxes.length}`;
+  let valueElement = button.querySelector("span");
+
+  if (!valueElement) {
+    valueElement = document.createElement("span");
+    button.append(valueElement);
+  }
+
+  button.dataset.selectLabel = label;
+  button.setAttribute("aria-haspopup", "listbox");
+  button.setAttribute("aria-expanded", String(selectRoot.classList.contains("open")));
+  button.innerHTML = `${label}: <span>${value}</span>`;
+  button.classList.toggle("has-selection", selectedCount > 0 && selectedCount < checkboxes.length);
+  selectRoot.dataset.reactorValue = value;
+}
+
+function updateAllReactorSelectSummaries(root = document) {
+  root.querySelectorAll(".reactor-select").forEach(updateReactorSelectSummary);
+}
 
 function renderRows() {
   rows.innerHTML = competitors
@@ -104,38 +331,128 @@ function renderRows() {
             <button class="switch ${reviewOn ? "on" : ""}" data-kind="review" data-index="${index}" aria-label="Сбор отзывов ${name}"></button>
           </td>
           <td>${reviewSources}</td>
-          <td class="action-col"><button class="delete-btn" data-action="delete" data-index="${index}" aria-label="Удалить ${name}"><span aria-hidden="true"></span></button></td>
+          <td class="action-col"><button class="delete-btn" data-action="delete" data-index="${index}" aria-label="Удалить ${name}"><span class="svg-icon icon-delete" aria-hidden="true"></span></button></td>
         </tr>
       `;
     })
     .join("");
+  applyReactorComponents(rows);
+}
+
+function renderSourceBadges(sources) {
+  return sources.map(([label, tone]) => `<span class="source-badge ${tone}">${label}</span>`).join("");
+}
+
+function getDefaultHotelDetail(name = "Ocean View Suite - PROMO") {
+  const cleanName = (name || "").trim();
+  const knownHotel = hotelBaseHotels.find((hotel) => hotel.name === cleanName) || hotelBaseHotels[2];
+  return {
+    ...knownHotel,
+    name: cleanName || knownHotel.name,
+    sourcesList: [
+      {
+        name: "Форма бронирования",
+        id: "3242342",
+        url: "https://www.booking.com/hotel/th/hemingways-silk.html",
+        enabled: true,
+      },
+      {
+        name: "Островок",
+        id: "hemingwayssilkhotel",
+        url: "https://www.booking.com/hotel/th/hemingways-silk.html",
+        enabled: true,
+      },
+      {
+        name: "Agoda",
+        id: "hemingwayssilkhotel",
+        url: "https://www.booking.com/hotel/th/hemingways-silk.html",
+        enabled: false,
+        error: "Не удалось загрузить данные. Отредактируйте источник",
+      },
+    ],
+  };
+}
+
+function getHotelDetailByName(name) {
+  const cleanName = (name || "").trim();
+  const baseHotel = hotelBaseHotels.find((hotel) => hotel.name === cleanName);
+  if (baseHotel) return getDefaultHotelDetail(baseHotel.name);
+
+  const candidate = competitorHotelCandidates.find((hotel) => hotel[1] === cleanName);
+  if (candidate) {
+    return {
+      ...getDefaultHotelDetail(candidate[1]),
+      id: candidate[0],
+      name: candidate[1],
+      address: candidate[2],
+    };
+  }
+
+  return getDefaultHotelDetail(cleanName);
+}
+
+function renderHotelDetailSources(sources) {
+  hotelDetailSources.innerHTML = sources
+    .map(
+      (source) => `
+        <div class="hotel-source-row">
+          <div class="hotel-source-main">
+            <div class="hotel-source-top">
+              <button class="switch ${source.enabled ? "on" : ""}" type="button" aria-label="${source.name}"></button>
+              <div class="hotel-source-copy">
+                <div class="hotel-source-name">
+                  <span>${source.name}</span>
+                  ${source.error ? `<b>ОШИБКА</b>` : ""}
+                </div>
+                ${
+                  source.error
+                    ? `<p class="hotel-source-error">${source.error}</p>`
+                    : `<p class="hotel-source-helper">ID: ${source.id}</p>`
+                }
+              </div>
+            </div>
+            <div class="source-url-field">
+              <span>URL:</span>
+              <p>${source.url}</p>
+            </div>
+          </div>
+          <button class="btn secondary source-delete-button" type="button"><span class="btn-icon svg-icon icon-delete" aria-hidden="true"></span>Удалить</button>
+        </div>
+      `
+    )
+    .join("");
+  applyReactorComponents(hotelDetailSources);
 }
 
 function renderHotelBaseList(filter = "") {
   const normalizedFilter = filter.trim().toLowerCase();
   const filteredHotels = hotelBaseHotels.filter((hotel) => {
-    const haystack = `${hotel.name} ${hotel.address} ${hotel.id}`.toLowerCase();
+    const haystack = `${hotel.id} ${hotel.name} ${hotel.country} ${hotel.region} ${hotel.city} ${hotel.address} ${hotel.priceSources} ${hotel.reviewSources}`.toLowerCase();
     return haystack.includes(normalizedFilter);
   });
 
+  hotelbaseCount.textContent = filter.trim() ? filteredHotels.length : "1 500";
   hotelbaseList.innerHTML = filteredHotels
     .map(
       (hotel) => `
-        <article class="hotel-card">
-          <div>
-            <h3>${hotel.name}</h3>
-            <p>${hotel.address}</p>
-            <div class="hotel-meta">
-              <span>ID: ${hotel.id}</span>
-              <span>Цены: ${hotel.priceSources}</span>
-              <span>Отзывы: ${hotel.reviewSources}</span>
-            </div>
-          </div>
-          <button class="btn primary" data-action="select-hotel" data-id="${hotel.id}">Выбрать</button>
-        </article>
+        <tr>
+          <td>${hotel.id}</td>
+          <td><a href="#" data-action="open-hotel-detail" data-id="${hotel.id}">${hotel.name}</a></td>
+          <td><div class="source-badges">${renderSourceBadges(hotel.sources)}</div></td>
+          <td>${hotel.country}</td>
+          <td>${hotel.region}</td>
+          <td>${hotel.city}</td>
+          <td>${hotel.address}</td>
+          <td class="hotelbase-action-cell">
+            <button class="hotelbase-action-button" data-action="select-hotel" data-id="${hotel.id}" aria-label="Действия для ${hotel.name}">
+              <span class="svg-icon icon-more-horiz" aria-hidden="true"></span>
+            </button>
+          </td>
+        </tr>
       `
     )
     .join("");
+  applyReactorComponents(hotelbaseList);
 }
 
 function renderAddHotels(filter = "") {
@@ -166,6 +483,7 @@ function renderAddHotels(filter = "") {
     })
     .join("");
   updateAddSelectedButton();
+  applyReactorComponents(addHotelsRows);
 }
 
 function renderReplaceHotels(filter = "") {
@@ -189,6 +507,7 @@ function renderReplaceHotels(filter = "") {
       `;
     })
     .join("");
+  applyReactorComponents(replaceHotelsRows);
 }
 
 function updateAddSelectedButton() {
@@ -200,12 +519,14 @@ function showCompetitorsRoute() {
   addCompetitorRoute.classList.remove("active");
   replaceHotelRoute.classList.remove("active");
   hotelbaseRoute.classList.remove("active");
+  hotelDetailRoute.classList.remove("active");
 }
 
 function showAddCompetitorRoute() {
   competitorsRoute.classList.remove("active");
   hotelbaseRoute.classList.remove("active");
   replaceHotelRoute.classList.remove("active");
+  hotelDetailRoute.classList.remove("active");
   addCompetitorRoute.classList.add("active");
   renderAddHotels(addHotelsSearch.value);
   updateAddSelectedButton();
@@ -215,6 +536,7 @@ function showReplaceHotelRoute() {
   competitorsRoute.classList.remove("active");
   addCompetitorRoute.classList.remove("active");
   hotelbaseRoute.classList.remove("active");
+  hotelDetailRoute.classList.remove("active");
   replaceHotelRoute.classList.add("active");
   renderReplaceHotels(replaceHotelsSearch.value);
 }
@@ -223,8 +545,37 @@ function showHotelBaseRoute() {
   competitorsRoute.classList.remove("active");
   addCompetitorRoute.classList.remove("active");
   replaceHotelRoute.classList.remove("active");
+  hotelDetailRoute.classList.remove("active");
   hotelbaseRoute.classList.add("active");
   renderHotelBaseList(hotelbaseSearch.value);
+}
+
+function showHotelDetailRoute(hotel, returnRoute = "competitors") {
+  hotelDetailReturnRoute = returnRoute;
+  hotelDetailTitle.textContent = hotel.name;
+  hotelDetailCountry.textContent = hotel.country || "Таиланд";
+  hotelDetailRegion.textContent = hotel.region || "Пхукет";
+  hotelDetailCity.textContent = hotel.city || "Патонг";
+  hotelDetailAddress.textContent = hotel.address || "Сои Хемингвэйс Силк, Патонг, Пхукет, Таиланд";
+  renderHotelDetailSources(hotel.sourcesList || getDefaultHotelDetail(hotel.name).sourcesList);
+
+  competitorsRoute.classList.remove("active");
+  addCompetitorRoute.classList.remove("active");
+  replaceHotelRoute.classList.remove("active");
+  hotelbaseRoute.classList.remove("active");
+  hotelDetailRoute.classList.add("active");
+}
+
+function goBackFromHotelDetail() {
+  if (hotelDetailReturnRoute === "hotelbase") {
+    showHotelBaseRoute();
+    return;
+  }
+
+  showCompetitorsRoute();
+  if (hotelDetailReturnRoute === "settings") {
+    setTab("settings", { force: true });
+  }
 }
 
 function setTab(nextTab, options = {}) {
@@ -242,6 +593,7 @@ function setTab(nextTab, options = {}) {
   document.querySelectorAll(".tab-page").forEach((page) => {
     page.classList.toggle("active", page.id === `${nextTab}Page`);
   });
+  applyReactorComponents(document.querySelector(".tabs"));
 }
 
 function showDialog(mode) {
@@ -342,7 +694,6 @@ function hideToast() {
 
 function addHotelFromHotelBase() {
   showHotelBaseRoute();
-  showToast("Открыт раздел HotelBase");
 }
 
 function selectHotel(hotelId) {
@@ -393,6 +744,11 @@ document.querySelectorAll(".tab").forEach((tab) => {
 });
 
 document.querySelector("#globalBack").addEventListener("click", () => {
+  if (hotelDetailRoute.classList.contains("active")) {
+    goBackFromHotelDetail();
+    return;
+  }
+
   if (addCompetitorRoute.classList.contains("active") || replaceHotelRoute.classList.contains("active") || hotelbaseRoute.classList.contains("active")) {
     showCompetitorsRoute();
   }
@@ -418,9 +774,7 @@ rows.addEventListener("click", (event) => {
 
   if (target.dataset.action === "open-competitor") {
     const hotelName = competitors[Number(target.dataset.index)]?.[0] || "";
-    hotelbaseSearch.value = hotelName.split(" - ")[0];
-    showHotelBaseRoute();
-    showToast("Открыт раздел HotelBase");
+    showHotelDetailRoute(getHotelDetailByName(hotelName), "competitors");
   }
 });
 
@@ -430,14 +784,18 @@ document.querySelector("#addCompetitorButton").addEventListener("click", () => {
   showAddCompetitorRoute();
 });
 
-document.querySelectorAll("[data-filter-dropdown]").forEach((button) => {
+document.querySelectorAll(".reactor-select .filter-chip").forEach((button) => {
   button.addEventListener("click", (event) => {
     event.stopPropagation();
     const currentFilter = button.closest(".filter-open");
     document.querySelectorAll(".filter-open.open").forEach((filter) => {
-      if (filter !== currentFilter) filter.classList.remove("open");
+      if (filter !== currentFilter) {
+        filter.classList.remove("open");
+        updateReactorSelectSummary(filter);
+      }
     });
     currentFilter.classList.toggle("open");
+    updateReactorSelectSummary(currentFilter);
   });
 });
 
@@ -445,8 +803,28 @@ document.querySelectorAll(".filter-menu").forEach((menu) => {
   menu.addEventListener("click", (event) => event.stopPropagation());
 });
 
+document.querySelectorAll(".reactor-select .filter-menu").forEach((menu) => {
+  menu.addEventListener("change", (event) => {
+    if (!event.target.matches("input[type='checkbox']")) return;
+    updateReactorSelectSummary(menu.closest(".reactor-select"));
+  });
+});
+
+document.querySelectorAll(".reactor-select .filter-reset").forEach((button) => {
+  button.addEventListener("click", () => {
+    const selectRoot = button.closest(".reactor-select");
+    selectRoot.querySelectorAll("input[type='checkbox']").forEach((checkbox) => {
+      checkbox.checked = true;
+    });
+    updateReactorSelectSummary(selectRoot);
+  });
+});
+
 document.addEventListener("click", () => {
-  document.querySelectorAll(".filter-open.open").forEach((filter) => filter.classList.remove("open"));
+  document.querySelectorAll(".filter-open.open").forEach((filter) => {
+    filter.classList.remove("open");
+    updateReactorSelectSummary(filter);
+  });
 });
 
 addHotelsSearch.addEventListener("input", () => renderAddHotels(addHotelsSearch.value));
@@ -479,7 +857,6 @@ addSelectedCompetitorsButton.addEventListener("click", () => {
 });
 
 document.querySelector("#hotelbaseButton").addEventListener("click", addHotelFromHotelBase);
-document.querySelector("#backFromHotelBase").addEventListener("click", showCompetitorsRoute);
 document.querySelector("#addHotelBaseRow").addEventListener("click", () => {
   hotelbaseSearch.value = "";
   renderHotelBaseList("");
@@ -487,14 +864,29 @@ document.querySelector("#addHotelBaseRow").addEventListener("click", () => {
 });
 document.querySelector("#hotelLink").addEventListener("click", (event) => {
   event.preventDefault();
-  showHotelBaseRoute();
+  const hotel = getHotelDetailByName(event.currentTarget.textContent);
+  hotel.address = document.querySelector("#hotelAddress").textContent;
+  showHotelDetailRoute(hotel, "settings");
 });
 
 hotelbaseSearch.addEventListener("input", () => renderHotelBaseList(hotelbaseSearch.value));
 hotelbaseList.addEventListener("click", (event) => {
-  const button = event.target.closest("[data-action='select-hotel']");
+  const button = event.target.closest("[data-action]");
   if (!button) return;
-  selectHotel(button.dataset.id);
+  event.preventDefault();
+  if (button.dataset.action === "open-hotel-detail") {
+    const hotel = hotelBaseHotels.find((item) => item.id === button.dataset.id);
+    if (hotel) showHotelDetailRoute(getDefaultHotelDetail(hotel.name), "hotelbase");
+  }
+  if (button.dataset.action === "select-hotel") {
+    selectHotel(button.dataset.id);
+  }
+});
+
+hotelDetailSources.addEventListener("click", (event) => {
+  const switchButton = event.target.closest(".switch");
+  if (!switchButton) return;
+  switchButton.classList.toggle("on");
 });
 
 replaceHotelsSearch.addEventListener("input", () => renderReplaceHotels(replaceHotelsSearch.value));
@@ -520,6 +912,8 @@ document.querySelector("#languageSelect").addEventListener("change", () => {
 });
 
 document.querySelector("#saveButton").addEventListener("click", () => showDialog("save"));
+document.querySelector("#hotelDetailSave").addEventListener("click", () => showToast("Изменения сохранены"));
+document.querySelector("#hotelDetailDelete").addEventListener("click", () => showToast("Открыто удаление отеля"));
 document.querySelector("#dialogClose").addEventListener("click", hideDialog);
 toastClose.addEventListener("click", hideToast);
 modal.addEventListener("click", (event) => {
@@ -535,3 +929,5 @@ renderAddHotels();
 renderReplaceHotels();
 renderHotelBaseList();
 applyInitialScenario();
+applyReactorComponents();
+updateAllReactorSelectSummaries();

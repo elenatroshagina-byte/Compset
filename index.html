@@ -10,7 +10,7 @@
     <div class="app-shell">
       <aside class="sidebar" aria-label="Основная навигация">
         <div class="provider">
-          <button class="icon-button inverse" aria-label="Меню">⋮</button>
+          <button class="icon-button inverse" aria-label="Меню"><span class="svg-icon icon-menu-vert" aria-hidden="true"></span></button>
           <div class="avatar">P</div>
           <div class="provider-text">
             <span>Имя провайдера</span>
@@ -20,19 +20,19 @@
 
         <nav class="menu">
           <button class="menu-item level-1">
-            <span class="menu-icon">☼</span>
+            <span class="menu-icon"><span class="svg-icon icon-ai" aria-hidden="true"></span></span>
             <span>Помощник</span>
-            <span class="chevron">⌃</span>
+            <span class="chevron"><span class="svg-icon icon-arrow-drop-up" aria-hidden="true"></span></span>
           </button>
           <button class="menu-item level-1">
-            <span class="menu-icon">▣</span>
+            <span class="menu-icon"><span class="svg-icon icon-bed-double" aria-hidden="true"></span></span>
             <span>Управление номерами</span>
-            <span class="chevron">⌄</span>
+            <span class="chevron"><span class="svg-icon icon-arrow-drop-down" aria-hidden="true"></span></span>
           </button>
           <button class="menu-item level-1">
-            <span class="menu-icon">⌂</span>
+            <span class="menu-icon"><span class="svg-icon icon-hotel" aria-hidden="true"></span></span>
             <span>Настройки гостиницы</span>
-            <span class="chevron">⌄</span>
+            <span class="chevron"><span class="svg-icon icon-arrow-drop-down" aria-hidden="true"></span></span>
           </button>
           <button class="menu-item sub">Общие настройки</button>
           <button class="menu-item sub">Банковские реквизиты</button>
@@ -65,14 +65,14 @@
 
       <main class="workspace">
         <header class="topbar">
-          <button class="icon-button" id="globalBack" aria-label="Назад">‹</button>
+          <button class="icon-button" id="globalBack" aria-label="Назад"><span class="svg-icon icon-arrow-left" aria-hidden="true"></span></button>
           <div class="topbar-spacer"></div>
-          <button class="icon-button" aria-label="Документы">▣</button>
-          <button class="icon-button" aria-label="Настройки">⚙</button>
-          <button class="icon-button" aria-label="Уведомления">♢</button>
-          <button class="icon-button" aria-label="Помощь">?</button>
-          <button class="icon-button" aria-label="Поиск">⌕</button>
-          <button class="user-button">◎ elena.trosha</button>
+          <button class="icon-button" aria-label="Документы"><span class="svg-icon icon-file" aria-hidden="true"></span></button>
+          <button class="icon-button" aria-label="Настройки"><span class="svg-icon icon-settings" aria-hidden="true"></span></button>
+          <button class="icon-button" aria-label="Уведомления"><span class="svg-icon icon-notification" aria-hidden="true"></span></button>
+          <button class="icon-button" aria-label="Помощь"><span class="svg-icon icon-help" aria-hidden="true"></span></button>
+          <button class="icon-button" aria-label="Поиск"><span class="svg-icon icon-search" aria-hidden="true"></span></button>
+          <button class="user-button"><span class="svg-icon icon-account" aria-hidden="true"></span> elena.trosha</button>
         </header>
 
         <section class="content">
@@ -96,7 +96,7 @@
               <article class="tile competitors-tile">
                 <header class="tile-header">
                   <h2>Список конкурентов</h2>
-                  <button class="btn primary" id="addCompetitorButton"><span class="btn-icon">+</span>Добавить</button>
+                  <button class="btn primary" id="addCompetitorButton"><span class="btn-icon svg-icon icon-add" aria-hidden="true"></span>Добавить</button>
                 </header>
                 <div class="table-wrap">
                   <table class="competitors-table">
@@ -175,10 +175,10 @@
               </header>
               <div class="add-hotels-body">
                 <div class="add-filters">
-                  <div class="filter-open">
+                  <div class="filter-open reactor-select" data-select-label="Страна">
                     <button class="filter-chip" data-filter-dropdown="country" type="button">Страна: <span>Все</span></button>
                     <div class="filter-menu">
-                      <button class="filter-reset" type="button">× Сбросить все</button>
+                      <button class="filter-reset" type="button"><span class="svg-icon icon-cancel" aria-hidden="true"></span>Сбросить все</button>
                       <label><input type="checkbox" checked /> Таиланд</label>
                       <label><input type="checkbox" checked /> Россия</label>
                       <label><input type="checkbox" checked /> Турция</label>
@@ -186,10 +186,10 @@
                       <label><input type="checkbox" checked /> Индонезия</label>
                     </div>
                   </div>
-                  <div class="filter-open">
+                  <div class="filter-open reactor-select" data-select-label="Регион">
                     <button class="filter-chip" data-filter-dropdown="region" type="button">Регион: <span>Все</span></button>
                     <div class="filter-menu">
-                      <button class="filter-reset" type="button">× Сбросить все</button>
+                      <button class="filter-reset" type="button"><span class="svg-icon icon-cancel" aria-hidden="true"></span>Сбросить все</button>
                       <label><input type="checkbox" checked /> Центральный</label>
                       <label><input type="checkbox" checked /> Северо - Восточный</label>
                       <label><input type="checkbox" checked /> Северный</label>
@@ -199,10 +199,10 @@
                       <label><input type="checkbox" checked /> Столичный</label>
                     </div>
                   </div>
-                  <div class="filter-open">
+                  <div class="filter-open reactor-select" data-select-label="Город">
                     <button class="filter-chip" data-filter-dropdown="city" type="button">Город: <span>Все</span></button>
                     <div class="filter-menu">
-                      <button class="filter-reset" type="button">× Сбросить все</button>
+                      <button class="filter-reset" type="button"><span class="svg-icon icon-cancel" aria-hidden="true"></span>Сбросить все</button>
                       <label><input type="checkbox" checked /> Пхукет</label>
                       <label><input type="checkbox" checked /> Бангкок</label>
                       <label><input type="checkbox" checked /> Патонг</label>
@@ -212,7 +212,7 @@
                   </div>
                   <button class="btn secondary apply-filter">Применить</button>
                   <label class="add-search">
-                    <span aria-hidden="true">⌕</span>
+                    <span class="svg-icon icon-search" aria-hidden="true"></span>
                     <input id="addHotelsSearch" type="search" placeholder="Название или ID отеля" />
                   </label>
                 </div>
@@ -221,16 +221,16 @@
                 <div class="add-table-top">
                   <div></div>
                   <div class="pagination" aria-label="Пагинация">
-                    <button disabled>‹‹</button>
-                    <button disabled>‹</button>
+                    <button disabled><span class="svg-icon icon-arrow-double-left" aria-hidden="true"></span></button>
+                    <button disabled><span class="svg-icon icon-arrow-left" aria-hidden="true"></span></button>
                     <button class="active">1</button>
                     <button>2</button>
                     <button>3</button>
                     <button>4</button>
                     <button>5</button>
                     <button>6</button>
-                    <button>›</button>
-                    <button>››</button>
+                    <button><span class="svg-icon icon-arrow-right" aria-hidden="true"></span></button>
+                    <button><span class="svg-icon icon-arrow-double-right" aria-hidden="true"></span></button>
                   </div>
                 </div>
 
@@ -250,18 +250,18 @@
                 </div>
 
                 <div class="add-table-actions">
-                  <button class="btn primary" id="addSelectedCompetitors" disabled><span class="btn-icon">+</span>Добавить</button>
+                  <button class="btn primary" id="addSelectedCompetitors" disabled><span class="btn-icon svg-icon icon-add" aria-hidden="true"></span>Добавить</button>
                   <div class="pagination" aria-label="Пагинация">
-                    <button disabled>‹‹</button>
-                    <button disabled>‹</button>
+                    <button disabled><span class="svg-icon icon-arrow-double-left" aria-hidden="true"></span></button>
+                    <button disabled><span class="svg-icon icon-arrow-left" aria-hidden="true"></span></button>
                     <button class="active">1</button>
                     <button>2</button>
                     <button>3</button>
                     <button>4</button>
                     <button>5</button>
                     <button>6</button>
-                    <button>›</button>
-                    <button>››</button>
+                    <button><span class="svg-icon icon-arrow-right" aria-hidden="true"></span></button>
+                    <button><span class="svg-icon icon-arrow-double-right" aria-hidden="true"></span></button>
                   </div>
                 </div>
               </div>
@@ -276,10 +276,10 @@
               </header>
               <div class="add-hotels-body">
                 <div class="add-filters">
-                  <div class="filter-open">
+                  <div class="filter-open reactor-select" data-select-label="Страна">
                     <button class="filter-chip" data-filter-dropdown="replace-country" type="button">Страна: <span>Все</span></button>
                     <div class="filter-menu">
-                      <button class="filter-reset" type="button">× Сбросить все</button>
+                      <button class="filter-reset" type="button"><span class="svg-icon icon-cancel" aria-hidden="true"></span>Сбросить все</button>
                       <label><input type="checkbox" checked /> Таиланд</label>
                       <label><input type="checkbox" checked /> Россия</label>
                       <label><input type="checkbox" checked /> Турция</label>
@@ -287,10 +287,10 @@
                       <label><input type="checkbox" checked /> Индонезия</label>
                     </div>
                   </div>
-                  <div class="filter-open">
+                  <div class="filter-open reactor-select" data-select-label="Регион">
                     <button class="filter-chip" data-filter-dropdown="replace-region" type="button">Регион: <span>Все</span></button>
                     <div class="filter-menu">
-                      <button class="filter-reset" type="button">× Сбросить все</button>
+                      <button class="filter-reset" type="button"><span class="svg-icon icon-cancel" aria-hidden="true"></span>Сбросить все</button>
                       <label><input type="checkbox" checked /> Центральный</label>
                       <label><input type="checkbox" checked /> Северо - Восточный</label>
                       <label><input type="checkbox" checked /> Северный</label>
@@ -300,10 +300,10 @@
                       <label><input type="checkbox" checked /> Столичный</label>
                     </div>
                   </div>
-                  <div class="filter-open">
+                  <div class="filter-open reactor-select" data-select-label="Город">
                     <button class="filter-chip" data-filter-dropdown="replace-city" type="button">Город: <span>Все</span></button>
                     <div class="filter-menu">
-                      <button class="filter-reset" type="button">× Сбросить все</button>
+                      <button class="filter-reset" type="button"><span class="svg-icon icon-cancel" aria-hidden="true"></span>Сбросить все</button>
                       <label><input type="checkbox" checked /> Пхукет</label>
                       <label><input type="checkbox" checked /> Бангкок</label>
                       <label><input type="checkbox" checked /> Патонг</label>
@@ -313,7 +313,7 @@
                   </div>
                   <button class="btn secondary apply-filter">Применить</button>
                   <label class="add-search">
-                    <span aria-hidden="true">⌕</span>
+                    <span class="svg-icon icon-search" aria-hidden="true"></span>
                     <input id="replaceHotelsSearch" type="search" placeholder="Название или ID отеля" />
                   </label>
                 </div>
@@ -322,16 +322,16 @@
                 <div class="add-table-top">
                   <div></div>
                   <div class="pagination" aria-label="Пагинация">
-                    <button disabled>‹‹</button>
-                    <button disabled>‹</button>
+                    <button disabled><span class="svg-icon icon-arrow-double-left" aria-hidden="true"></span></button>
+                    <button disabled><span class="svg-icon icon-arrow-left" aria-hidden="true"></span></button>
                     <button class="active">1</button>
                     <button>2</button>
                     <button>3</button>
                     <button>4</button>
                     <button>5</button>
                     <button>6</button>
-                    <button>›</button>
-                    <button>››</button>
+                    <button><span class="svg-icon icon-arrow-right" aria-hidden="true"></span></button>
+                    <button><span class="svg-icon icon-arrow-double-right" aria-hidden="true"></span></button>
                   </div>
                 </div>
 
@@ -353,16 +353,16 @@
                 <div class="add-table-actions replace-actions">
                   <div></div>
                   <div class="pagination" aria-label="Пагинация">
-                    <button disabled>‹‹</button>
-                    <button disabled>‹</button>
+                    <button disabled><span class="svg-icon icon-arrow-double-left" aria-hidden="true"></span></button>
+                    <button disabled><span class="svg-icon icon-arrow-left" aria-hidden="true"></span></button>
                     <button class="active">1</button>
                     <button>2</button>
                     <button>3</button>
                     <button>4</button>
                     <button>5</button>
                     <button>6</button>
-                    <button>›</button>
-                    <button>››</button>
+                    <button><span class="svg-icon icon-arrow-right" aria-hidden="true"></span></button>
+                    <button><span class="svg-icon icon-arrow-double-right" aria-hidden="true"></span></button>
                   </div>
                 </div>
               </div>
@@ -370,25 +370,175 @@
           </section>
 
           <section class="route-page hotelbase-route" id="hotelbaseRoute" aria-label="HotelBase">
-            <button class="back-link" id="backFromHotelBase">‹ Назад к конкурентам</button>
-            <div class="hotelbase-head">
-              <div>
-                <h1>HotelBase</h1>
-                <p>Выберите отель, который нужно добавить в блок «Мой отель»</p>
-              </div>
-              <button class="btn primary" id="addHotelBaseRow"><span class="btn-icon">+</span>Добавить отель</button>
-            </div>
+            <h1>Управление отелями</h1>
 
             <article class="tile hotelbase-panel">
-              <header class="tile-header">
+              <header class="hotelbase-panel-header">
                 <h2>Список отелей</h2>
-                <label class="hotelbase-search">
-                  <span>Поиск</span>
-                  <input id="hotelbaseSearch" type="search" placeholder="Название, город или ID" />
-                </label>
+                <div class="hotelbase-header-actions">
+                  <button class="btn primary" id="addHotelBaseRow"><span class="btn-icon svg-icon icon-add" aria-hidden="true"></span>Добавить отель</button>
+                  <button class="btn secondary" type="button">Легенда</button>
+                </div>
               </header>
-              <div class="hotelbase-list" id="hotelbaseList"></div>
+              <div class="hotelbase-body">
+                <div class="hotelbase-filters">
+                  <div class="filter-open reactor-select" data-select-label="Страна">
+                    <button class="filter-chip" type="button">Страна: <span>Все</span></button>
+                    <div class="filter-menu">
+                      <button class="filter-reset" type="button"><span class="svg-icon icon-cancel" aria-hidden="true"></span>Сбросить все</button>
+                      <label><input type="checkbox" checked /> Таиланд</label>
+                      <label><input type="checkbox" checked /> Россия</label>
+                      <label><input type="checkbox" checked /> Турция</label>
+                      <label><input type="checkbox" checked /> ОАЭ</label>
+                      <label><input type="checkbox" checked /> Индонезия</label>
+                    </div>
+                  </div>
+                  <div class="filter-open reactor-select" data-select-label="Регион">
+                    <button class="filter-chip" type="button">Регион: <span>Все</span></button>
+                    <div class="filter-menu">
+                      <button class="filter-reset" type="button"><span class="svg-icon icon-cancel" aria-hidden="true"></span>Сбросить все</button>
+                      <label><input type="checkbox" checked /> Пхукет</label>
+                      <label><input type="checkbox" checked /> Бангкок</label>
+                      <label><input type="checkbox" checked /> Сураттхани</label>
+                      <label><input type="checkbox" checked /> Канчанабури</label>
+                      <label><input type="checkbox" checked /> Марий Эл</label>
+                    </div>
+                  </div>
+                  <div class="filter-open reactor-select" data-select-label="Город">
+                    <button class="filter-chip" type="button">Город: <span>Все</span></button>
+                    <div class="filter-menu">
+                      <button class="filter-reset" type="button"><span class="svg-icon icon-cancel" aria-hidden="true"></span>Сбросить все</button>
+                      <label><input type="checkbox" checked /> Патонг</label>
+                      <label><input type="checkbox" checked /> Бангкок</label>
+                      <label><input type="checkbox" checked /> Ката</label>
+                      <label><input type="checkbox" checked /> Кхао Сок</label>
+                      <label><input type="checkbox" checked /> Канчанабури</label>
+                    </div>
+                  </div>
+                  <div class="filter-open reactor-select" data-select-label="Источники">
+                    <button class="filter-chip" type="button">Источники: <span>Все</span></button>
+                    <div class="filter-menu">
+                      <button class="filter-reset" type="button"><span class="svg-icon icon-cancel" aria-hidden="true"></span>Сбросить все</button>
+                      <label><input type="checkbox" checked /> Booking</label>
+                      <label><input type="checkbox" checked /> Booking Engine</label>
+                      <label><input type="checkbox" checked /> Agoda</label>
+                      <label><input type="checkbox" checked /> Островок</label>
+                      <label><input type="checkbox" checked /> Яндекс Путешествия</label>
+                    </div>
+                  </div>
+                  <div class="filter-open reactor-select" data-select-label="Статус источника">
+                    <button class="filter-chip wide" type="button">Статус источника: <span>Все</span></button>
+                    <div class="filter-menu">
+                      <button class="filter-reset" type="button"><span class="svg-icon icon-cancel" aria-hidden="true"></span>Сбросить все</button>
+                      <label><input type="checkbox" checked /> Активен</label>
+                      <label><input type="checkbox" checked /> Ошибка</label>
+                      <label><input type="checkbox" checked /> Отключен</label>
+                    </div>
+                  </div>
+                  <button class="btn secondary apply-filter" type="button">Применить</button>
+                  <label class="hotelbase-search">
+                    <span class="svg-icon icon-search" aria-hidden="true"></span>
+                    <input id="hotelbaseSearch" type="search" placeholder="Название или Hotel ID" />
+                  </label>
+                </div>
+
+                <div class="hotelbase-table-meta">
+                  <p class="hotels-count">Отелей: <strong id="hotelbaseCount">1 500</strong></p>
+                  <div class="pagination" aria-label="Пагинация">
+                    <button disabled><span class="svg-icon icon-arrow-double-left" aria-hidden="true"></span></button>
+                    <button disabled><span class="svg-icon icon-arrow-left" aria-hidden="true"></span></button>
+                    <button class="active">1</button>
+                    <button>2</button>
+                    <button>3</button>
+                    <button>4</button>
+                    <button>5</button>
+                    <button>6</button>
+                    <button><span class="svg-icon icon-arrow-right" aria-hidden="true"></span></button>
+                    <button><span class="svg-icon icon-arrow-double-right" aria-hidden="true"></span></button>
+                  </div>
+                </div>
+
+                <div class="hotelbase-table-wrap">
+                  <table class="hotelbase-table">
+                    <thead>
+                      <tr>
+                        <th>ID отеля</th>
+                        <th>Название</th>
+                        <th>Источники</th>
+                        <th>Страна</th>
+                        <th>Регион</th>
+                        <th>Город</th>
+                        <th>Адрес</th>
+                        <th>Действие</th>
+                      </tr>
+                    </thead>
+                    <tbody id="hotelbaseList"></tbody>
+                  </table>
+                </div>
+
+                <div class="hotelbase-table-meta bottom">
+                  <div></div>
+                  <div class="pagination" aria-label="Пагинация">
+                    <button disabled><span class="svg-icon icon-arrow-double-left" aria-hidden="true"></span></button>
+                    <button disabled><span class="svg-icon icon-arrow-left" aria-hidden="true"></span></button>
+                    <button class="active">1</button>
+                    <button>2</button>
+                    <button>3</button>
+                    <button>4</button>
+                    <button>5</button>
+                    <button>6</button>
+                    <button><span class="svg-icon icon-arrow-right" aria-hidden="true"></span></button>
+                    <button><span class="svg-icon icon-arrow-double-right" aria-hidden="true"></span></button>
+                  </div>
+                </div>
+              </div>
             </article>
+          </section>
+
+          <section class="route-page hotel-detail-route" id="hotelDetailRoute" aria-label="Карточка отеля">
+            <h1 id="hotelDetailTitle">Ocean View Suite - PROMO</h1>
+
+            <div class="hotel-detail-stack">
+              <article class="tile hotel-detail-tile">
+                <header class="tile-header">
+                  <h2>Локация</h2>
+                </header>
+                <div class="hotel-detail-body">
+                  <div class="detail-field-row">
+                    <label>Страна</label>
+                    <div class="detail-field select-like" id="hotelDetailCountry">Таиланд</div>
+                  </div>
+                  <div class="detail-field-row">
+                    <label>Регион</label>
+                    <div class="detail-field select-like" id="hotelDetailRegion">Пхукет</div>
+                  </div>
+                  <div class="detail-field-row">
+                    <label>Город</label>
+                    <div class="detail-field select-like" id="hotelDetailCity">Патонг</div>
+                  </div>
+                  <div class="detail-field-row">
+                    <label>Адрес</label>
+                    <div class="detail-field disabled" id="hotelDetailAddress">Сои Хемингвэйс Силк, Патонг, Пхукет, Таиланд</div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="tile hotel-detail-tile">
+                <header class="tile-header">
+                  <h2>Источники сбора данных</h2>
+                </header>
+                <div class="hotel-sources" id="hotelDetailSources"></div>
+                <button class="dash-button hotel-source-add" type="button">
+                  <span class="svg-icon icon-add" aria-hidden="true"></span>
+                  <strong>Добавить ещё</strong>
+                </button>
+              </article>
+
+              <div class="hotel-detail-actions">
+                <button class="btn primary" id="hotelDetailSave" type="button">Сохранить</button>
+                <button class="btn secondary" id="hotelDetailDelete" type="button">Удалить отель</button>
+              </div>
+            </div>
           </section>
         </section>
 
@@ -406,10 +556,10 @@
       <section class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle">
         <header class="dialog-header">
           <h2 id="dialogTitle">Сохранить изменения?</h2>
-          <button class="icon-button close" id="dialogClose" aria-label="Закрыть">×</button>
+          <button class="icon-button close" id="dialogClose" aria-label="Закрыть"><span class="svg-icon icon-cancel" aria-hidden="true"></span></button>
         </header>
         <div class="dialog-body">
-          <div class="warning-icon" aria-hidden="true">!</div>
+          <div class="warning-icon"><span class="svg-icon icon-warning" aria-hidden="true"></span></div>
           <p id="dialogText">Вы действительно хотите сохранить изменения?</p>
         </div>
         <footer class="dialog-footer" id="dialogActions"></footer>
@@ -417,9 +567,9 @@
     </div>
 
     <div class="toast hidden" id="toast" role="status">
-      <span class="toast-icon" aria-hidden="true">✓</span>
+      <span class="toast-icon"><span class="svg-icon icon-success" aria-hidden="true"></span></span>
       <span class="toast-message" id="toastMessage"></span>
-      <button class="toast-close" id="toastClose" type="button" aria-label="Закрыть уведомление">×</button>
+      <button class="toast-close" id="toastClose" type="button" aria-label="Закрыть уведомление"><span class="svg-icon icon-cancel" aria-hidden="true"></span></button>
     </div>
 
     <script src="./app.js"></script>
